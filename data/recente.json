@@ -4,9 +4,9 @@
   "source": "NASA FIRMS Area API",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/api/area/",
   "status": "ok",
-  "last_attempt_utc": "2026-11-29T01:22:18Z",
-  "last_success_utc": "2026-11-29T01:22:18Z",
-  "last_observation_utc": "2026-11-28T18:10:00Z",
+  "last_attempt_utc": "2026-11-29T08:53:12Z",
+  "last_success_utc": "2026-11-29T08:53:12Z",
+  "last_observation_utc": "2026-11-29T06:09:00Z",
   "query_days": 2,
   "filters": "VIIRS confidence n/h; dia e noite separados; geometria IBGE",
   "sensors": {
@@ -14,13 +14,13 @@
       "status": "ok",
       "response_state": "ok",
       "summary": {
-        "detections": 28,
+        "detections": 29,
         "diurnal": 28,
-        "nocturnal": 0,
-        "latest_observation_utc": "2026-11-28T17:26:00Z"
+        "nocturnal": 1,
+        "latest_observation_utc": "2026-11-29T06:09:00Z"
       },
       "exclusions": {
-        "outside_amazonas": 73,
+        "outside_amazonas": 83,
         "low_confidence": 1,
         "invalid": 0
       }
@@ -29,19 +29,219 @@
       "status": "ok",
       "response_state": "ok",
       "summary": {
-        "detections": 20,
+        "detections": 44,
         "diurnal": 15,
-        "nocturnal": 5,
-        "latest_observation_utc": "2026-11-28T18:10:00Z"
+        "nocturnal": 29,
+        "latest_observation_utc": "2026-11-29T05:10:00Z"
       },
       "exclusions": {
-        "outside_amazonas": 61,
+        "outside_amazonas": 120,
         "low_confidence": 0,
         "invalid": 0
       }
     }
   },
   "detections": [
+    {
+      "latitude": -9.04794,
+      "longitude": -67.75894,
+      "observed_at_utc": "2026-11-29T06:09:00Z",
+      "confidence": "n",
+      "daynight": "N",
+      "sensor": "NOAA20"
+    },
+    {
+      "latitude": -3.45097,
+      "longitude": -57.5053,
+      "observed_at_utc": "2026-11-29T05:10:00Z",
+      "confidence": "n",
+      "daynight": "N",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -3.10347,
+      "longitude": -56.81266,
+      "observed_at_utc": "2026-11-29T05:10:00Z",
+      "confidence": "n",
+      "daynight": "N",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -3.09634,
+      "longitude": -56.81507,
+      "observed_at_utc": "2026-11-29T05:10:00Z",
+      "confidence": "n",
+      "daynight": "N",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -2.94094,
+      "longitude": -56.85363,
+      "observed_at_utc": "2026-11-29T05:10:00Z",
+      "confidence": "n",
+      "daynight": "N",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -2.75383,
+      "longitude": -56.59268,
+      "observed_at_utc": "2026-11-29T05:10:00Z",
+      "confidence": "n",
+      "daynight": "N",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -2.75008,
+      "longitude": -56.89767,
+      "observed_at_utc": "2026-11-29T05:10:00Z",
+      "confidence": "n",
+      "daynight": "N",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -2.74999,
+      "longitude": -56.5956,
+      "observed_at_utc": "2026-11-29T05:10:00Z",
+      "confidence": "n",
+      "daynight": "N",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -2.70453,
+      "longitude": -56.66526,
+      "observed_at_utc": "2026-11-29T05:10:00Z",
+      "confidence": "n",
+      "daynight": "N",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -2.69785,
+      "longitude": -56.64316,
+      "observed_at_utc": "2026-11-29T05:10:00Z",
+      "confidence": "n",
+      "daynight": "N",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -2.62383,
+      "longitude": -56.57184,
+      "observed_at_utc": "2026-11-29T05:10:00Z",
+      "confidence": "n",
+      "daynight": "N",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -2.62329,
+      "longitude": -56.57527,
+      "observed_at_utc": "2026-11-29T05:10:00Z",
+      "confidence": "n",
+      "daynight": "N",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -2.6174,
+      "longitude": -56.61298,
+      "observed_at_utc": "2026-11-29T05:10:00Z",
+      "confidence": "n",
+      "daynight": "N",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -2.6141,
+      "longitude": -56.61247,
+      "observed_at_utc": "2026-11-29T05:10:00Z",
+      "confidence": "n",
+      "daynight": "N",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -2.59878,
+      "longitude": -56.49422,
+      "observed_at_utc": "2026-11-29T05:10:00Z",
+      "confidence": "n",
+      "daynight": "N",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -2.578,
+      "longitude": -57.47445,
+      "observed_at_utc": "2026-11-29T05:10:00Z",
+      "confidence": "n",
+      "daynight": "N",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -2.54053,
+      "longitude": -57.53992,
+      "observed_at_utc": "2026-11-29T05:10:00Z",
+      "confidence": "n",
+      "daynight": "N",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -2.53775,
+      "longitude": -57.53593,
+      "observed_at_utc": "2026-11-29T05:10:00Z",
+      "confidence": "n",
+      "daynight": "N",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -2.5372,
+      "longitude": -57.53942,
+      "observed_at_utc": "2026-11-29T05:10:00Z",
+      "confidence": "n",
+      "daynight": "N",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -2.53666,
+      "longitude": -57.5429,
+      "observed_at_utc": "2026-11-29T05:10:00Z",
+      "confidence": "n",
+      "daynight": "N",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -2.53611,
+      "longitude": -57.54638,
+      "observed_at_utc": "2026-11-29T05:10:00Z",
+      "confidence": "n",
+      "daynight": "N",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -2.53278,
+      "longitude": -57.54587,
+      "observed_at_utc": "2026-11-29T05:10:00Z",
+      "confidence": "n",
+      "daynight": "N",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -2.48385,
+      "longitude": -57.42415,
+      "observed_at_utc": "2026-11-29T05:10:00Z",
+      "confidence": "n",
+      "daynight": "N",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -2.4833,
+      "longitude": -57.42763,
+      "observed_at_utc": "2026-11-29T05:10:00Z",
+      "confidence": "n",
+      "daynight": "N",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -2.38354,
+      "longitude": -57.21716,
+      "observed_at_utc": "2026-11-29T05:10:00Z",
+      "confidence": "n",
+      "daynight": "N",
+      "sensor": "NOAA21"
+    },
     {
       "latitude": -0.13486,
       "longitude": -67.11023,
@@ -436,6 +636,6 @@
     -56.0954,
     2.2185
   ],
-  "count": 48,
+  "count": 73,
   "snapshot_age_hours": 0.0
 }
