@@ -4,9 +4,9 @@
   "source": "NASA FIRMS Area API",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/api/area/",
   "status": "ok",
-  "last_attempt_utc": "2026-11-28T20:13:55Z",
-  "last_success_utc": "2026-11-28T20:13:55Z",
-  "last_observation_utc": "2026-11-28T05:29:00Z",
+  "last_attempt_utc": "2026-11-29T01:22:18Z",
+  "last_success_utc": "2026-11-29T01:22:18Z",
+  "last_observation_utc": "2026-11-28T18:10:00Z",
   "query_days": 2,
   "filters": "VIIRS confidence n/h; dia e noite separados; geometria IBGE",
   "sensors": {
@@ -14,14 +14,14 @@
       "status": "ok",
       "response_state": "ok",
       "summary": {
-        "detections": 151,
-        "diurnal": 84,
-        "nocturnal": 67,
-        "latest_observation_utc": "2026-11-27T17:43:00Z"
+        "detections": 28,
+        "diurnal": 28,
+        "nocturnal": 0,
+        "latest_observation_utc": "2026-11-28T17:26:00Z"
       },
       "exclusions": {
-        "outside_amazonas": 81,
-        "low_confidence": 0,
+        "outside_amazonas": 73,
+        "low_confidence": 1,
         "invalid": 0
       }
     },
@@ -29,19 +29,363 @@
       "status": "ok",
       "response_state": "ok",
       "summary": {
-        "detections": 70,
-        "diurnal": 41,
-        "nocturnal": 29,
-        "latest_observation_utc": "2026-11-28T05:29:00Z"
+        "detections": 20,
+        "diurnal": 15,
+        "nocturnal": 5,
+        "latest_observation_utc": "2026-11-28T18:10:00Z"
       },
       "exclusions": {
-        "outside_amazonas": 59,
-        "low_confidence": 1,
+        "outside_amazonas": 61,
+        "low_confidence": 0,
         "invalid": 0
       }
     }
   },
   "detections": [
+    {
+      "latitude": -0.13486,
+      "longitude": -67.11023,
+      "observed_at_utc": "2026-11-28T18:10:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -7.92599,
+      "longitude": -63.5302,
+      "observed_at_utc": "2026-11-28T18:08:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -7.11544,
+      "longitude": -63.02376,
+      "observed_at_utc": "2026-11-28T18:08:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -6.65386,
+      "longitude": -63.02357,
+      "observed_at_utc": "2026-11-28T18:08:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -6.64938,
+      "longitude": -63.02433,
+      "observed_at_utc": "2026-11-28T18:08:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -6.60379,
+      "longitude": -62.9203,
+      "observed_at_utc": "2026-11-28T18:08:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -6.6019,
+      "longitude": -62.91914,
+      "observed_at_utc": "2026-11-28T18:08:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -6.39954,
+      "longitude": -62.83197,
+      "observed_at_utc": "2026-11-28T18:08:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -2.34771,
+      "longitude": -56.95517,
+      "observed_at_utc": "2026-11-28T18:08:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -2.34589,
+      "longitude": -56.96115,
+      "observed_at_utc": "2026-11-28T18:08:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -9.32604,
+      "longitude": -67.76527,
+      "observed_at_utc": "2026-11-28T18:06:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -9.22609,
+      "longitude": -65.85165,
+      "observed_at_utc": "2026-11-28T18:06:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -9.16207,
+      "longitude": -65.52661,
+      "observed_at_utc": "2026-11-28T18:06:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -9.12601,
+      "longitude": -67.85637,
+      "observed_at_utc": "2026-11-28T18:06:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -9.04871,
+      "longitude": -67.75801,
+      "observed_at_utc": "2026-11-28T18:06:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA21"
+    },
+    {
+      "latitude": -4.67901,
+      "longitude": -70.02604,
+      "observed_at_utc": "2026-11-28T17:26:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA20"
+    },
+    {
+      "latitude": -3.76643,
+      "longitude": -63.57881,
+      "observed_at_utc": "2026-11-28T17:26:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA20"
+    },
+    {
+      "latitude": -3.76505,
+      "longitude": -63.57817,
+      "observed_at_utc": "2026-11-28T17:26:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA20"
+    },
+    {
+      "latitude": -2.98837,
+      "longitude": -56.93275,
+      "observed_at_utc": "2026-11-28T17:26:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA20"
+    },
+    {
+      "latitude": -2.90855,
+      "longitude": -56.94477,
+      "observed_at_utc": "2026-11-28T17:26:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA20"
+    },
+    {
+      "latitude": -2.8534,
+      "longitude": -57.47413,
+      "observed_at_utc": "2026-11-28T17:26:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA20"
+    },
+    {
+      "latitude": -2.74157,
+      "longitude": -56.93901,
+      "observed_at_utc": "2026-11-28T17:26:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA20"
+    },
+    {
+      "latitude": -2.64108,
+      "longitude": -56.85821,
+      "observed_at_utc": "2026-11-28T17:26:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA20"
+    },
+    {
+      "latitude": -2.53783,
+      "longitude": -57.54139,
+      "observed_at_utc": "2026-11-28T17:26:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA20"
+    },
+    {
+      "latitude": -2.53731,
+      "longitude": -57.53794,
+      "observed_at_utc": "2026-11-28T17:26:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA20"
+    },
+    {
+      "latitude": -2.53504,
+      "longitude": -57.54533,
+      "observed_at_utc": "2026-11-28T17:26:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA20"
+    },
+    {
+      "latitude": -2.53452,
+      "longitude": -57.54189,
+      "observed_at_utc": "2026-11-28T17:26:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA20"
+    },
+    {
+      "latitude": -2.48776,
+      "longitude": -56.83249,
+      "observed_at_utc": "2026-11-28T17:26:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA20"
+    },
+    {
+      "latitude": -2.48669,
+      "longitude": -56.82549,
+      "observed_at_utc": "2026-11-28T17:26:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA20"
+    },
+    {
+      "latitude": -2.48442,
+      "longitude": -56.833,
+      "observed_at_utc": "2026-11-28T17:26:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA20"
+    },
+    {
+      "latitude": -2.48389,
+      "longitude": -56.82949,
+      "observed_at_utc": "2026-11-28T17:26:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA20"
+    },
+    {
+      "latitude": -2.29264,
+      "longitude": -57.15522,
+      "observed_at_utc": "2026-11-28T17:26:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA20"
+    },
+    {
+      "latitude": -2.24027,
+      "longitude": -56.83501,
+      "observed_at_utc": "2026-11-28T17:26:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA20"
+    },
+    {
+      "latitude": -2.10149,
+      "longitude": -56.87848,
+      "observed_at_utc": "2026-11-28T17:26:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA20"
+    },
+    {
+      "latitude": -9.26033,
+      "longitude": -65.6126,
+      "observed_at_utc": "2026-11-28T17:24:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA20"
+    },
+    {
+      "latitude": -9.25579,
+      "longitude": -65.62021,
+      "observed_at_utc": "2026-11-28T17:24:00Z",
+      "confidence": "h",
+      "daynight": "D",
+      "sensor": "NOAA20"
+    },
+    {
+      "latitude": -9.25535,
+      "longitude": -65.61675,
+      "observed_at_utc": "2026-11-28T17:24:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA20"
+    },
+    {
+      "latitude": -9.25491,
+      "longitude": -65.6133,
+      "observed_at_utc": "2026-11-28T17:24:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA20"
+    },
+    {
+      "latitude": -9.25447,
+      "longitude": -65.60988,
+      "observed_at_utc": "2026-11-28T17:24:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA20"
+    },
+    {
+      "latitude": -9.13982,
+      "longitude": -68.18723,
+      "observed_at_utc": "2026-11-28T17:24:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA20"
+    },
+    {
+      "latitude": -9.13407,
+      "longitude": -68.19327,
+      "observed_at_utc": "2026-11-28T17:24:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA20"
+    },
+    {
+      "latitude": -9.13344,
+      "longitude": -68.18805,
+      "observed_at_utc": "2026-11-28T17:24:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA20"
+    },
+    {
+      "latitude": -7.10957,
+      "longitude": -63.03743,
+      "observed_at_utc": "2026-11-28T17:24:00Z",
+      "confidence": "n",
+      "daynight": "D",
+      "sensor": "NOAA20"
+    },
     {
       "latitude": -2.49428,
       "longitude": -57.0015,
@@ -81,1734 +425,6 @@
       "confidence": "n",
       "daynight": "N",
       "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.91818,
-      "longitude": -65.40786,
-      "observed_at_utc": "2026-11-27T18:28:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.81643,
-      "longitude": -67.67829,
-      "observed_at_utc": "2026-11-27T18:28:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.81572,
-      "longitude": -67.67709,
-      "observed_at_utc": "2026-11-27T18:28:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -9.29574,
-      "longitude": -65.49953,
-      "observed_at_utc": "2026-11-27T18:25:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -9.04024,
-      "longitude": -65.42365,
-      "observed_at_utc": "2026-11-27T18:25:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -8.26905,
-      "longitude": -61.29978,
-      "observed_at_utc": "2026-11-27T18:25:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -7.73798,
-      "longitude": -61.08706,
-      "observed_at_utc": "2026-11-27T18:25:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -7.73245,
-      "longitude": -61.09478,
-      "observed_at_utc": "2026-11-27T18:25:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -7.73086,
-      "longitude": -61.09636,
-      "observed_at_utc": "2026-11-27T18:25:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -5.50372,
-      "longitude": -60.91969,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -5.27344,
-      "longitude": -60.15598,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -4.57897,
-      "longitude": -59.51388,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -4.51083,
-      "longitude": -59.56029,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -4.17478,
-      "longitude": -59.35667,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -4.07821,
-      "longitude": -57.56002,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -3.65038,
-      "longitude": -58.17345,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -3.6215,
-      "longitude": -58.23333,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -3.59965,
-      "longitude": -58.2178,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -3.44365,
-      "longitude": -57.93972,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -3.40822,
-      "longitude": -58.47864,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -3.40447,
-      "longitude": -58.4792,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -3.37024,
-      "longitude": -59.29486,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -3.32686,
-      "longitude": -57.65389,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -3.3071,
-      "longitude": -58.79136,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -3.18762,
-      "longitude": -58.60149,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -3.18388,
-      "longitude": -58.60205,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -3.12648,
-      "longitude": -58.99762,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -3.12581,
-      "longitude": -58.99337,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -3.12282,
-      "longitude": -58.99819,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -3.09341,
-      "longitude": -59.09745,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.96749,
-      "longitude": -58.50804,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.93284,
-      "longitude": -57.95903,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.89962,
-      "longitude": -57.8481,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.86695,
-      "longitude": -57.53325,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.85724,
-      "longitude": -57.47059,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.81127,
-      "longitude": -57.2817,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.77434,
-      "longitude": -57.3641,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.74132,
-      "longitude": -57.63243,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.6999,
-      "longitude": -56.65383,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.69834,
-      "longitude": -57.35875,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.69541,
-      "longitude": -57.36652,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.69484,
-      "longitude": -57.36294,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.69372,
-      "longitude": -57.3558,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.69315,
-      "longitude": -57.35222,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.68909,
-      "longitude": -57.35284,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.68267,
-      "longitude": -57.36481,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.67984,
-      "longitude": -57.34692,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.65649,
-      "longitude": -57.11954,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.64658,
-      "longitude": -56.8661,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.64238,
-      "longitude": -56.86674,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.63155,
-      "longitude": -57.80326,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.62681,
-      "longitude": -57.79884,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.59627,
-      "longitude": -58.06466,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.58926,
-      "longitude": -58.07074,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.58636,
-      "longitude": -58.00113,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.57579,
-      "longitude": -57.55535,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.52862,
-      "longitude": -57.55241,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.51894,
-      "longitude": -57.54311,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.51035,
-      "longitude": -57.54086,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.49639,
-      "longitude": -57.00669,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.49162,
-      "longitude": -57.00353,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.49049,
-      "longitude": -56.83496,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.4904,
-      "longitude": -56.99596,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.48747,
-      "longitude": -57.42141,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.48623,
-      "longitude": -56.99658,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.48504,
-      "longitude": -56.82785,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.46501,
-      "longitude": -59.69166,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.46439,
-      "longitude": -59.68768,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.45532,
-      "longitude": -57.50607,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.34422,
-      "longitude": -56.95243,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.28911,
-      "longitude": -58.87835,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.21812,
-      "longitude": -56.86477,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.17795,
-      "longitude": -56.22958,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -1.05896,
-      "longitude": -60.32871,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -1.05605,
-      "longitude": -60.3331,
-      "observed_at_utc": "2026-11-27T17:43:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -7.95201,
-      "longitude": -61.82851,
-      "observed_at_utc": "2026-11-27T17:41:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -7.95149,
-      "longitude": -61.82501,
-      "observed_at_utc": "2026-11-27T17:41:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -7.8994,
-      "longitude": -61.7722,
-      "observed_at_utc": "2026-11-27T17:41:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -7.74074,
-      "longitude": -61.08224,
-      "observed_at_utc": "2026-11-27T17:41:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -7.73901,
-      "longitude": -61.09317,
-      "observed_at_utc": "2026-11-27T17:41:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -7.73742,
-      "longitude": -61.08275,
-      "observed_at_utc": "2026-11-27T17:41:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -7.5629,
-      "longitude": -60.80697,
-      "observed_at_utc": "2026-11-27T17:41:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -7.02421,
-      "longitude": -59.7715,
-      "observed_at_utc": "2026-11-27T17:41:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -7.02364,
-      "longitude": -59.76781,
-      "observed_at_utc": "2026-11-27T17:41:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -6.9634,
-      "longitude": -59.46889,
-      "observed_at_utc": "2026-11-27T17:41:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -6.90667,
-      "longitude": -59.0582,
-      "observed_at_utc": "2026-11-27T17:41:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -6.90189,
-      "longitude": -60.01873,
-      "observed_at_utc": "2026-11-27T17:41:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -6.90133,
-      "longitude": -60.01513,
-      "observed_at_utc": "2026-11-27T17:41:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -6.83531,
-      "longitude": -59.10523,
-      "observed_at_utc": "2026-11-27T17:41:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -6.81218,
-      "longitude": -59.00507,
-      "observed_at_utc": "2026-11-27T17:41:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -6.76939,
-      "longitude": -60.04372,
-      "observed_at_utc": "2026-11-27T17:41:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -6.76601,
-      "longitude": -60.04424,
-      "observed_at_utc": "2026-11-27T17:41:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -6.76262,
-      "longitude": -60.04475,
-      "observed_at_utc": "2026-11-27T17:41:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -6.90586,
-      "longitude": -59.0592,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -6.90263,
-      "longitude": -59.05891,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -4.66052,
-      "longitude": -59.57618,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -3.63563,
-      "longitude": -58.23593,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -3.18558,
-      "longitude": -58.60368,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -3.18399,
-      "longitude": -58.6017,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.90899,
-      "longitude": -56.9445,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.75747,
-      "longitude": -56.56342,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.69804,
-      "longitude": -57.36292,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.69752,
-      "longitude": -56.65488,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.69182,
-      "longitude": -57.35349,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.69082,
-      "longitude": -57.35547,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.68708,
-      "longitude": -57.35416,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.68381,
-      "longitude": -57.36495,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.68289,
-      "longitude": -57.36689,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.65768,
-      "longitude": -57.12007,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.64422,
-      "longitude": -56.86859,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.63547,
-      "longitude": -57.80709,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.62976,
-      "longitude": -56.67783,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.615,
-      "longitude": -58.16195,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.58645,
-      "longitude": -58.00279,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.58148,
-      "longitude": -58.00337,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.57408,
-      "longitude": -57.55344,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.57346,
-      "longitude": -57.48497,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.49588,
-      "longitude": -57.00648,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.49127,
-      "longitude": -57.00715,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.48983,
-      "longitude": -56.99767,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.48956,
-      "longitude": -56.8358,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.48847,
-      "longitude": -56.8353,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.48365,
-      "longitude": -56.82718,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.4825,
-      "longitude": -56.82669,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.40159,
-      "longitude": -57.09625,
-      "observed_at_utc": "2026-11-27T16:45:00Z",
-      "confidence": "n",
-      "daynight": "D",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -3.57717,
-      "longitude": -60.60173,
-      "observed_at_utc": "2026-11-27T05:48:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -3.5766,
-      "longitude": -60.60397,
-      "observed_at_utc": "2026-11-27T05:48:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -3.57656,
-      "longitude": -60.6057,
-      "observed_at_utc": "2026-11-27T05:48:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -3.32567,
-      "longitude": -57.65517,
-      "observed_at_utc": "2026-11-27T05:48:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.92675,
-      "longitude": -57.96012,
-      "observed_at_utc": "2026-11-27T05:48:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.91062,
-      "longitude": -56.94484,
-      "observed_at_utc": "2026-11-27T05:48:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.69767,
-      "longitude": -57.36065,
-      "observed_at_utc": "2026-11-27T05:48:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.6972,
-      "longitude": -57.36385,
-      "observed_at_utc": "2026-11-27T05:48:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.69291,
-      "longitude": -57.35662,
-      "observed_at_utc": "2026-11-27T05:48:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.69244,
-      "longitude": -57.35983,
-      "observed_at_utc": "2026-11-27T05:48:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.58121,
-      "longitude": -58.00917,
-      "observed_at_utc": "2026-11-27T05:48:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.58079,
-      "longitude": -58.01204,
-      "observed_at_utc": "2026-11-27T05:48:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.53087,
-      "longitude": -57.54894,
-      "observed_at_utc": "2026-11-27T05:48:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.53041,
-      "longitude": -57.55205,
-      "observed_at_utc": "2026-11-27T05:48:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.52865,
-      "longitude": -57.54908,
-      "observed_at_utc": "2026-11-27T05:48:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.52817,
-      "longitude": -57.55219,
-      "observed_at_utc": "2026-11-27T05:48:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.52572,
-      "longitude": -57.54809,
-      "observed_at_utc": "2026-11-27T05:48:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.52397,
-      "longitude": -57.54515,
-      "observed_at_utc": "2026-11-27T05:48:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.48961,
-      "longitude": -56.99647,
-      "observed_at_utc": "2026-11-27T05:48:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.4891,
-      "longitude": -56.99983,
-      "observed_at_utc": "2026-11-27T05:48:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.48762,
-      "longitude": -56.9954,
-      "observed_at_utc": "2026-11-27T05:48:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.48713,
-      "longitude": -56.99878,
-      "observed_at_utc": "2026-11-27T05:48:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.48427,
-      "longitude": -56.99561,
-      "observed_at_utc": "2026-11-27T05:48:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -2.30791,
-      "longitude": -58.50214,
-      "observed_at_utc": "2026-11-27T05:48:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA21"
-    },
-    {
-      "latitude": -3.63995,
-      "longitude": -57.48475,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -3.63808,
-      "longitude": -57.61595,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -3.6328,
-      "longitude": -57.62462,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -3.63003,
-      "longitude": -57.42742,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -3.5949,
-      "longitude": -57.5712,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -3.59414,
-      "longitude": -57.57581,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -3.5754,
-      "longitude": -60.60748,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -3.41973,
-      "longitude": -56.90069,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -3.40772,
-      "longitude": -57.34083,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.96009,
-      "longitude": -57.66023,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.95079,
-      "longitude": -57.81591,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.92719,
-      "longitude": -57.96259,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.92329,
-      "longitude": -57.96194,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.90727,
-      "longitude": -56.94579,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.90491,
-      "longitude": -57.37714,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.90418,
-      "longitude": -57.38169,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.88269,
-      "longitude": -56.6319,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.86797,
-      "longitude": -56.67676,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.86729,
-      "longitude": -56.68096,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.75738,
-      "longitude": -56.56721,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.75376,
-      "longitude": -56.56663,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.75343,
-      "longitude": -56.59226,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.75277,
-      "longitude": -56.59645,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.74981,
-      "longitude": -56.5917,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.74915,
-      "longitude": -56.59589,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.74685,
-      "longitude": -56.58696,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.74619,
-      "longitude": -56.59114,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.73919,
-      "longitude": -57.6351,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.73842,
-      "longitude": -57.63984,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.73752,
-      "longitude": -58.18795,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.71101,
-      "longitude": -58.29948,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.69491,
-      "longitude": -57.35704,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.69418,
-      "longitude": -57.36162,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.69344,
-      "longitude": -57.36621,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.69113,
-      "longitude": -57.35643,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.6904,
-      "longitude": -57.36102,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.68736,
-      "longitude": -57.35582,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.68514,
-      "longitude": -57.36959,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.6821,
-      "longitude": -57.36438,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.68136,
-      "longitude": -57.36898,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.64994,
-      "longitude": -56.89012,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.64924,
-      "longitude": -56.89445,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.64626,
-      "longitude": -56.88953,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.64556,
-      "longitude": -56.89386,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.63068,
-      "longitude": -56.68185,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.59354,
-      "longitude": -56.49507,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.59306,
-      "longitude": -58.06676,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.59225,
-      "longitude": -58.07184,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.58911,
-      "longitude": -58.0661,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.5883,
-      "longitude": -58.07118,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.58027,
-      "longitude": -57.49327,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.57752,
-      "longitude": -58.0124,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.57645,
-      "longitude": -57.49265,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.57359,
-      "longitude": -58.01173,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.5284,
-      "longitude": -57.54765,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.52764,
-      "longitude": -57.55235,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.52457,
-      "longitude": -57.54704,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.52074,
-      "longitude": -57.54643,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.48655,
-      "longitude": -56.83677,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.48629,
-      "longitude": -56.99538,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.48557,
-      "longitude": -56.99979,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.48397,
-      "longitude": -56.99771,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.48288,
-      "longitude": -56.83618,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.42831,
-      "longitude": -57.91701,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.40122,
-      "longitude": -57.03879,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -2.25767,
-      "longitude": -58.13078,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
-    },
-    {
-      "latitude": -1.90068,
-      "longitude": -58.22609,
-      "observed_at_utc": "2026-11-27T05:03:00Z",
-      "confidence": "n",
-      "daynight": "N",
-      "sensor": "NOAA20"
     }
   ],
   "alerts": [],
@@ -1820,6 +436,6 @@
     -56.0954,
     2.2185
   ],
-  "count": 221,
+  "count": 48,
   "snapshot_age_hours": 0.0
 }
