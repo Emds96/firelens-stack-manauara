@@ -3,42 +3,20 @@
   "area": "Estado do Amazonas, Brasil (contorno estadual simplificado de fonte secundária, baseado em IBGE)",
   "source": "NASA FIRMS Area API",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/api/area/",
-  "status": "ok",
-  "last_attempt_utc": "2026-12-02T13:57:20Z",
+  "status": "unavailable",
+  "last_attempt_utc": "2026-12-03T16:39:40Z",
   "last_success_utc": "2026-12-02T13:57:20Z",
   "last_observation_utc": "2026-12-02T05:54:00Z",
   "query_days": 2,
   "filters": "VIIRS confidence n/h; dia e noite separados; geometria IBGE",
   "sensors": {
     "VIIRS_NOAA20_NRT": {
-      "status": "ok",
-      "response_state": "ok",
-      "summary": {
-        "detections": 35,
-        "diurnal": 16,
-        "nocturnal": 19,
-        "latest_observation_utc": "2026-12-02T05:10:00Z"
-      },
-      "exclusions": {
-        "outside_amazonas": 120,
-        "low_confidence": 0,
-        "invalid": 0
-      }
+      "status": "error",
+      "message": "FIRMS VIIRS_NOAA20_NRT: consulta não concluída (HTTPError)"
     },
     "VIIRS_NOAA21_NRT": {
-      "status": "ok",
-      "response_state": "ok",
-      "summary": {
-        "detections": 27,
-        "diurnal": 22,
-        "nocturnal": 5,
-        "latest_observation_utc": "2026-12-02T05:54:00Z"
-      },
-      "exclusions": {
-        "outside_amazonas": 84,
-        "low_confidence": 0,
-        "invalid": 0
-      }
+      "status": "error",
+      "message": "FIRMS VIIRS_NOAA21_NRT: consulta não concluída (HTTPError)"
     }
   },
   "detections": [
@@ -539,7 +517,10 @@
       "sensor": "NOAA21"
     }
   ],
-  "alerts": [],
+  "alerts": [
+    "Falha em um ou mais sensores; exibindo última captura anterior, se disponível.",
+    "Dados desatualizados: última consulta bem-sucedida há mais de 4 horas."
+  ],
   "disclaimer": "Detecções de pixels, não incêndios individuais. NRT não significa observação instantânea.",
   "boundary_source": "Geometria estadual simplificada baseada em IBGE, recompilada por henriquemalvar/br-geojson; não representa precisão oficial de fronteira",
   "bbox_requested": [
@@ -548,6 +529,7 @@
     -56.0954,
     2.2185
   ],
+  "fallback_snapshot": true,
   "count": 62,
-  "snapshot_age_hours": 0.0
+  "snapshot_age_hours": 26.71
 }
