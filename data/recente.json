@@ -4,7 +4,7 @@
   "source": "NASA FIRMS Area API",
   "source_url": "https://firms.modaps.eosdis.nasa.gov/api/area/",
   "status": "unavailable",
-  "last_attempt_utc": "2026-12-04T09:11:52Z",
+  "last_attempt_utc": "2026-12-04T18:05:32Z",
   "last_success_utc": "2026-12-02T13:57:20Z",
   "last_observation_utc": "2026-12-02T05:54:00Z",
   "query_days": 2,
@@ -531,5 +531,5 @@
   ],
   "fallback_snapshot": true,
   "count": 62,
-  "snapshot_age_hours": 43.24
+  "snapshot_age_hours": 52.14
 }
